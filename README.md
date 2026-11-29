@@ -29,7 +29,15 @@
 
 ## Windows
 
-现有 Chrome 商店版本在 Windows 上提供 API Key 翻译。Windows 的 ChatGPT 订阅连接需要同时更新扩展和登录组件。
+**Windows 11 登录组件 3.0 测试版。** Chrome 商店扩展 3.0.3 及更早版本在 Windows 上只提供 API Key 翻译。订阅连接需要带 Windows 订阅入口的后续扩展版本。
+
+1. 打开 [Windows 下载页](https://github.com/sengozhao/whatsapp-teams-translator-downloads/releases/tag/v3.0-windows-preview)。普通 Intel 或 AMD 电脑选 **Windows x64**，ARM 电脑选 **Windows ARM64**。在 Windows **设置 → 系统 → 关于** 可以查看系统类型。
+2. 解压整个 ZIP，双击 **Sengo ChatGPT Connector.exe**。出现安装提示时点 **是**。安装只作用于当前 Windows 用户，配套运行时已随 ZIP 提供。
+3. 在支持 Windows 订阅的 Chrome 扩展中打开 **模型与连接**，选择 **ChatGPT 订阅**，点击 **继续使用 ChatGPT**。
+
+Windows 测试安装程序尚无代码签名，系统可能显示发布者提示。可以在 PowerShell 用 `Get-FileHash 文件名.zip -Algorithm SHA256` 校验 ZIP，并与下载页的 `.sha256` 文件对照。
+
+卸载时，可先在扩展里点 **断开连接**，再从解压目录重新打开安装程序，点 **否** 并确认卸载。
 
 ## 反馈
 
